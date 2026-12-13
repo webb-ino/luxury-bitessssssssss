@@ -1,0 +1,30 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function isAdmin() {
+      return request.auth != null && request.auth.token.admin == true;
+    }
+
+    // Product images: public read, admin-only write (uploads happen from /admin).
+    match /products/{allPaths=**} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Reports and backups: written by Cloud Functions (Admin SDK), read by admin only.
+    match /reports/{allPaths=**} {
+      allow read, write: if isAdmin();
+    }
+
+    match /backups/{allPaths=**} {
+      allow read, write: if isAdmin();
+    }
+
+    // Deny everything else by default.
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

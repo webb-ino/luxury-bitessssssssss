@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# next
+.next/
+out/
+
+# env — never commit real values
+.env
+.env.local
+.env.*.local
+
+# keep the placeholder example
+!.env.example
+
+# local records, exports, backups
+local-records/
+exports/
+backups/
+
+# firebase
+.firebase/
+firestore-debug.log
+ui-debug.log
+*service-account*.json
+serviceAccountKey*.json
+
+# misc
+.DS_Store
+*.tsbuildinfo
+npm-debug.log*

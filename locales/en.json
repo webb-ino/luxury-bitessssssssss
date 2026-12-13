@@ -1,0 +1,125 @@
+{
+  "nav": {
+    "menu": "menu",
+    "close": "close",
+    "home": "Home",
+    "process": "Our Process",
+    "experience": "Experience",
+    "about": "About",
+    "contacts": "Contacts",
+    "cart": "Cart"
+  },
+  "hero": {
+    "scrollToDiscover": "Scroll to discover",
+    "viewMenu": "View menu"
+  },
+  "shop": {
+    "title": "The counter",
+    "filterAll": "All",
+    "sort": "Sort",
+    "sortFeatured": "Featured",
+    "sortPriceAsc": "Price · low to high",
+    "sortPriceDesc": "Price · high to low",
+    "sortName": "Name A–Z",
+    "addToCart": "Add to cart",
+    "soldOut": "Sold out",
+    "empty": "Nothing here right now — check back soon.",
+    "loading": "Warming the oven…"
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty.",
+    "subtotal": "Subtotal",
+    "checkout": "Checkout",
+    "viewCart": "View cart",
+    "remove": "Remove"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "emptyCart": "Your cart is empty — add something from the counter first.",
+    "yourDetails": "Your details",
+    "name": "Name",
+    "phone": "Phone number",
+    "emailOptional": "Email (optional)",
+    "fulfilment": "Pickup or delivery",
+    "pickup": "Pickup",
+    "delivery": "Delivery",
+    "address": "Delivery address",
+    "date": "Date",
+    "timeSlot": "Time",
+    "notes": "Notes (optional)",
+    "notesPlaceholder": "Allergies, candle message, anything else…",
+    "whatsappConsent": "I agree to receive order updates on WhatsApp",
+    "placeOrder": "Place order",
+    "total": "Total",
+    "deliveryFee": "Delivery fee",
+    "required": "Please fill in the highlighted fields.",
+    "consentRequired": "Please agree to WhatsApp updates so we can confirm your order.",
+    "deliveryUnavailable": "Delivery is currently unavailable — please choose pickup."
+  },
+  "footer": {
+    "hours": "Hours",
+    "visit": "Visit",
+    "contact": "Contact",
+    "follow": "Follow",
+    "credit": "Website designed and developed by Webbino",
+    "contactLine": "Contact: webbino0408@gmail.com | +91 9406422417"
+  },
+  "common": {
+    "language": "Language",
+    "english": "English",
+    "hindi": "हिन्दी"
+  },
+  "admin": {
+    "login": {
+      "subtitle": "Owner dashboard",
+      "email": "Email",
+      "password": "Password",
+      "signIn": "Sign in",
+      "signingIn": "Signing in…",
+      "invalidCredentials": "Invalid email or password.",
+      "error": "Something went wrong. Please try again.",
+      "backToSite": "Back to",
+      "backToSiteLink": "the bakery"
+    },
+    "nav": {
+      "overview": "Overview",
+      "orders": "Orders",
+      "revenue": "Revenue",
+      "reports": "Monthly Reports",
+      "products": "Products & Categories",
+      "enquiries": "Enquiries",
+      "customers": "Customers",
+      "settings": "Settings",
+      "help": "Help & Support",
+      "signOut": "Sign out"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "unreadCount": "unread notifications",
+      "empty": "No notifications yet.",
+      "markAllRead": "Mark all as read",
+      "markRead": "Mark as read",
+      "mute": "Mute sounds",
+      "unmute": "Unmute sounds",
+      "viewAll": "View all notifications"
+    },
+    "common": {
+      "loading": "Loading…",
+      "empty": "No data available.",
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "edit": "Edit",
+      "add": "Add",
+      "search": "Search",
+      "filter": "Filter",
+      "exportCsv": "Export CSV",
+      "exportPdf": "Export PDF",
+      "confirm": "Confirm",
+      "yes": "Yes",
+      "no": "No",
+      "close": "Close"
+    }
+  }
+}

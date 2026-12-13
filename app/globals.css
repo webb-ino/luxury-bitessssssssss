@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f6efe3;
+  --paper: #fffdf7;
+  --ink: #2b211a;
+  --saffron: #c08329;
+  --cocoa: #7a5236;
+  --leaf: #5a6b4f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-mukta), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--saffron);
+  color: var(--paper);
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid var(--saffron);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Marquee rows — CSS keyframes only, duplicated content for a seamless loop */
+@keyframes drift-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes drift-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: drift-left var(--marquee-duration, 40s) linear infinite;
+}
+
+.marquee-track--reverse {
+  animation-name: drift-right;
+}
+
+.marquee-viewport:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.bob {
+  animation: bob 6s ease-in-out infinite;
+}
+
+.bob--delay {
+  animation-delay: -3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .bob {
+    animation: none;
+  }
+}

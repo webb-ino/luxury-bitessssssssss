@@ -1,0 +1,125 @@
+{
+  "nav": {
+    "menu": "मेन्यू",
+    "close": "बंद करें",
+    "home": "होम",
+    "process": "हमारी प्रक्रिया",
+    "experience": "अनुभव",
+    "about": "हमारे बारे में",
+    "contacts": "संपर्क",
+    "cart": "कार्ट"
+  },
+  "hero": {
+    "scrollToDiscover": "देखने के लिए स्क्रॉल करें",
+    "viewMenu": "मेन्यू देखें"
+  },
+  "shop": {
+    "title": "काउंटर",
+    "filterAll": "सभी",
+    "sort": "क्रम",
+    "sortFeatured": "चुनिंदा",
+    "sortPriceAsc": "कीमत · कम से ज़्यादा",
+    "sortPriceDesc": "कीमत · ज़्यादा से कम",
+    "sortName": "नाम अ–ज़",
+    "addToCart": "कार्ट में डालें",
+    "soldOut": "बिक गया",
+    "empty": "अभी यहाँ कुछ नहीं — जल्द फिर देखें।",
+    "loading": "ओवन गरम हो रहा है…"
+  },
+  "cart": {
+    "title": "आपकी कार्ट",
+    "empty": "आपकी कार्ट खाली है।",
+    "subtotal": "उप-योग",
+    "checkout": "चेकआउट",
+    "viewCart": "कार्ट देखें",
+    "remove": "हटाएँ"
+  },
+  "checkout": {
+    "title": "चेकआउट",
+    "emptyCart": "आपकी कार्ट खाली है — पहले काउंटर से कुछ जोड़ें।",
+    "yourDetails": "आपकी जानकारी",
+    "name": "नाम",
+    "phone": "फ़ोन नंबर",
+    "emailOptional": "ईमेल (वैकल्पिक)",
+    "fulfilment": "पिकअप या डिलीवरी",
+    "pickup": "पिकअप",
+    "delivery": "डिलीवरी",
+    "address": "डिलीवरी का पता",
+    "date": "तारीख",
+    "timeSlot": "समय",
+    "notes": "नोट्स (वैकल्पिक)",
+    "notesPlaceholder": "एलर्जी, केक पर संदेश, या कुछ और…",
+    "whatsappConsent": "मैं WhatsApp पर ऑर्डर अपडेट पाने के लिए सहमत हूँ",
+    "placeOrder": "ऑर्डर करें",
+    "total": "कुल",
+    "deliveryFee": "डिलीवरी शुल्क",
+    "required": "कृपया हाइलाइट किए गए फ़ील्ड भरें।",
+    "consentRequired": "कृपया WhatsApp अपडेट के लिए सहमति दें ताकि हम आपका ऑर्डर कन्फ़र्म कर सकें।",
+    "deliveryUnavailable": "डिलीवरी अभी उपलब्ध नहीं है — कृपया पिकअप चुनें।"
+  },
+  "footer": {
+    "hours": "समय",
+    "visit": "पता",
+    "contact": "संपर्क",
+    "follow": "फ़ॉलो करें",
+    "credit": "वेबसाइट डिज़ाइन और निर्माण Webbino द्वारा",
+    "contactLine": "संपर्क: webbino0408@gmail.com | +91 9406422417"
+  },
+  "common": {
+    "language": "भाषा",
+    "english": "English",
+    "hindi": "हिन्दी"
+  },
+  "admin": {
+    "login": {
+      "subtitle": "ओनर डैशबोर्ड",
+      "email": "ईमेल",
+      "password": "पासवर्ड",
+      "signIn": "साइन इन",
+      "signingIn": "साइन इन हो रहा है…",
+      "invalidCredentials": "अमान्य ईमेल या पासवर्ड।",
+      "error": "कुछ गड़बड़ हुई। कृपया पुनः प्रयास करें।",
+      "backToSite": "वापस",
+      "backToSiteLink": "बेकरी"
+    },
+    "nav": {
+      "overview": "अवलोकन",
+      "orders": "ऑर्डर",
+      "revenue": "राजस्व",
+      "reports": "मासिक रिपोर्ट",
+      "products": "उत्पाद और श्रेणियाँ",
+      "enquiries": "पूछताछ",
+      "customers": "ग्राहक",
+      "settings": "सेटिंग्स",
+      "help": "सहायता और समर्थन",
+      "signOut": "साइन आउट"
+    },
+    "notifications": {
+      "title": "सूचनाएं",
+      "unreadCount": "अपठित सूचनाएं",
+      "empty": "अभी तक कोई सूचना नहीं।",
+      "markAllRead": "सभी को पढ़ा हुआ चिह्नित करें",
+      "markRead": "पढ़ा हुआ चिह्नित करें",
+      "mute": "ध्वनि बंद करें",
+      "unmute": "ध्वनि चालू करें",
+      "viewAll": "सभी सूचनाएं देखें"
+    },
+    "common": {
+      "loading": "लोड हो रहा है…",
+      "empty": "कोई डेटा उपलब्ध नहीं।",
+      "save": "सेव करें",
+      "cancel": "रद्द करें",
+      "delete": "हटाएँ",
+      "edit": "संपादित करें",
+      "add": "जोड़ें",
+      "search": "खोजें",
+      "filter": "फ़िल्टर",
+      "exportCsv": "CSV निर्यात करें",
+      "exportPdf": "PDF निर्यात करें",
+      "confirm": "पुष्टि करें",
+      "yes": "हाँ",
+      "no": "नहीं",
+      "close": "बंद करें"
+    }
+  }
+}
