@@ -2,7 +2,7 @@ name: Deploy
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 jobs:
@@ -34,13 +34,15 @@ jobs:
         run: npm run lint
 
       - name: Build Next.js
+        env:
+          NEXT_PUBLIC_BASE_PATH: /luxury-bitessssssssss
+          NEXT_PUBLIC_FIREBASE_API_KEY: ${{ secrets.NEXT_PUBLIC_FIREBASE_API_KEY }}
+          NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: ${{ secrets.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN }}
+          NEXT_PUBLIC_FIREBASE_PROJECT_ID: ${{ secrets.NEXT_PUBLIC_FIREBASE_PROJECT_ID }}
+          NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET: ${{ secrets.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET }}
+          NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID: ${{ secrets.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID }}
+          NEXT_PUBLIC_FIREBASE_APP_ID: ${{ secrets.NEXT_PUBLIC_FIREBASE_APP_ID }}
         run: npm run build
-
-      # Get the base path from NEXT_PUBLIC_BASE_PATH env var or default
-      - name: Set base path
-        id: basepath
-        run: |
-          echo "BASE_PATH=${NEXT_PUBLIC_BASE_PATH:-''}" >> $GITHUB_OUTPUT
 
       # Deploy frontend to GitHub Pages
       - name: Deploy to GitHub Pages
@@ -84,10 +86,3 @@ jobs:
           projectId: ${{ secrets.NEXT_PUBLIC_FIREBASE_PROJECT_ID || 'demo-luxury-bites' }}
           region: asia-south1
           token: ${{ secrets.FIREBASE_TOKEN }}
-
-      # Export environment variables for frontend
-      - name: Export NEXT_PUBLIC vars
-        run: |
-          echo "NEXT_PUBLIC_BASE_PATH=${{ steps.basepath.outputs.BASE_PATH }}" >> $GITHUB_ENV
-          echo "NEXT_PUBLIC_FIREBASE_PROJECT_ID=${{ secrets.NEXT_PUBLIC_FIREBASE_PROJECT_ID || 'demo-luxury-bites' }}" >> $GITHUB_ENV
-          echo "NEXT_PUBLIC_BASE_URL=https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name || '' }}/" >> $GITHUB_ENV
