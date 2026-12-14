@@ -1,5 +1,6 @@
 # dependencies
 node_modules/
+functions/node_modules/
 
 # next
 .next/
@@ -9,6 +10,8 @@ out/
 .env
 .env.local
 .env.*.local
+functions/.env
+functions/.env.local
 
 # keep the placeholder example
 !.env.example
@@ -24,8 +27,21 @@ firestore-debug.log
 ui-debug.log
 *service-account*.json
 serviceAccountKey*.json
+/functions/lib/
+
+# build artifacts
+*.tsbuildinfo
+
+# Owner creation script (keep in repo, listed here for completeness)
+# /scripts/create-owner.ts
 
 # misc
 .DS_Store
-*.tsbuildinfo
 npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

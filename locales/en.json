@@ -68,7 +68,10 @@
   "common": {
     "language": "Language",
     "english": "English",
-    "hindi": "हिन्दी"
+    "hindi": "हिन्दी",
+    "inactive": "Inactive",
+    "yes": "Yes",
+    "no": "No"
   },
   "admin": {
     "login": {
@@ -119,7 +122,201 @@
       "confirm": "Confirm",
       "yes": "Yes",
       "no": "No",
-      "close": "Close"
+      "close": "Close",
+      "loadMore": "Load more",
+      "saving": "Saving…",
+      "notFound": "Not found.",
+      "viewAll": "View all",
+      "actions": "Actions",
+      "view": "View",
+      "backToAdmin": "← Back to admin dashboard"
+    },
+    "customers": {
+      "table": {
+        "name": "Name",
+        "phone": "Phone",
+        "email": "Email",
+        "orders": "Orders",
+        "totalSpent": "Total spent",
+        "lastOrder": "Last order"
+      }
+    },
+    "enquiries": {
+      "table": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "subject": "Subject",
+        "status": "Status",
+        "date": "Date"
+      }
+    },
+    "help": {
+      "contact": "Contact Webbino",
+      "developer": "Website Developer",
+      "credit": "Dashboard built and maintained by Webbino",
+      "support": "Support: webbino0408@gmail.com | +91 9406422417",
+      "emailUs": "Email us",
+      "emailBody": "Send a message to the admin team:",
+      "emailSubject": "Subject: Inquiry about Luxury Bites Admin",
+      "sendEmail": "Send Email",
+      "callUs": "Call us",
+      "callButton": "Call +91 9406422417",
+      "whatsapp": "WhatsApp",
+      "waButton": "WhatsApp +91 9406422417",
+      "waMessage": "Hello, I have a question about the admin panel.",
+      "waNote": "WhatsApp message (no API integration - opens wa.me)"
+    },
+    "orders": {
+      "backToOrders": "Back to orders",
+      "filters": {
+        "status": "Status",
+        "allStatuses": "All statuses",
+        "search": "Search",
+        "searchPlaceholder": "Order number, customer name, phone..."
+      },
+      "status": {
+        "pending": "Pending",
+        "confirmed": "Confirmed",
+        "preparing": "Preparing",
+        "ready": "Ready",
+        "completed": "Completed",
+        "cancelled": "Cancelled"
+      },
+      "fulfilment": {
+        "pickup": "Pickup",
+        "delivery": "Delivery"
+      },
+      "table": {
+        "order": "Order",
+        "customer": "Customer",
+        "items": "Items",
+        "fulfilment": "Fulfilment",
+        "total": "Total",
+        "status": "Status",
+        "date": "Date"
+      },
+      "detail": {
+        "customer": "Customer",
+        "name": "Name",
+        "phone": "Phone",
+        "email": "Email",
+        "whatsappConsent": "WhatsApp consent",
+        "fulfilment": "Fulfilment",
+        "type": "Type",
+        "address": "Address",
+        "timeSlot": "Time slot",
+        "notes": "Notes",
+        "items": "Items",
+        "subtotal": "Subtotal",
+        "deliveryFee": "Delivery fee",
+        "total": "Total",
+        "updateStatus": "Update status",
+        "saveStatus": "Save status"
+      },
+      "errors": {
+        "updateFailed": "Failed to update order. Check console for details."
+      },
+      "whatsapp": {
+        "title": "WhatsApp update",
+        "sendButton": "Send on WhatsApp",
+        "copyButton": "Copy message",
+        "copied": "Copied!",
+        "sentBadge": "WhatsApp sent",
+        "sentAt": "Last sent",
+        "noConsent": "Customer did not consent to WhatsApp messages."
+      }
+    },
+    "overview": {
+      "revenueToday": "Revenue today",
+      "ordersToday": "Orders today",
+      "pendingOrders": "Pending orders",
+      "totalProducts": "Total products",
+      "recentOrders": "Recent orders"
+    },
+    "products": {
+      "newProduct": "New product",
+      "editProduct": "Edit product",
+      "deleteTitle": "Delete product",
+      "deleteConfirm": "Are you sure?",
+      "deleteWarning": "This action cannot be undone.",
+      "errors": {
+        "saveFailed": "Failed to save product. Check console for details.",
+        "deleteFailed": "Failed to delete product. Check console for details."
+      },
+      "form": {
+        "name": "Name (English)",
+        "nameHi": "Name (Hindi)",
+        "description": "Description (English)",
+        "descriptionHi": "Description (Hindi)",
+        "price": "Price (₹)",
+        "stock": "Stock",
+        "categories": "Categories",
+        "featured": "Featured",
+        "visible": "Visible",
+        "slug": "Slug",
+        "image": "Image URL"
+      },
+      "table": {
+        "product": "Product",
+        "categories": "Categories",
+        "price": "Price",
+        "stock": "Stock",
+        "featured": "Featured",
+        "visible": "Visible"
+      }
+    },
+    "reports": {
+      "weekly": "Weekly Report",
+      "weeklyDateRange": "Date range",
+      "weeklyRevenue": "Revenue",
+      "weeklyOrders": "Orders",
+      "weeklyAvgOrder": "Avg order value",
+      "weeklyNewCustomers": "New customers",
+      "weeklyReturningCustomers": "Returning customers",
+      "monthly": "Monthly Report",
+      "monthlyMonth": "Month",
+      "monthlyRevenue": "Revenue",
+      "monthlyOrders": "Orders",
+      "monthlyAvgOrder": "Avg order value",
+      "monthlyTopProduct": "Top product",
+      "monthlyNewCustomers": "New customers",
+      "monthlyReturningCustomers": "Returning customers"
+    },
+    "revenue": {
+      "dailyRevenue": "Daily revenue",
+      "dailyOrders": "Daily orders",
+      "totalRevenue": "Total revenue",
+      "totalOrders": "Total orders",
+      "avgOrder": "Avg order value"
+    },
+    "settings": {
+      "basic": "Basic settings",
+      "restaurantName": "Shop name",
+      "phoneFormat": "Phone format",
+      "currency": "Currency",
+      "currencySymbol": "Currency symbol",
+      "taxRate": "Tax rate (%)",
+      "deliveryFee": "Delivery fee",
+      "businessHours": "Business hours",
+      "fulfillmentType": "Fulfilment type",
+      "fulfillment": {
+        "pickup": "Pickup only",
+        "delivery": "Delivery only",
+        "both": "Both"
+      },
+      "socialMedia": "Social media",
+      "instagram": "Instagram",
+      "instagramUrl": "Instagram URL",
+      "facebook": "Facebook",
+      "facebookUrl": "Facebook URL",
+      "twitter": "Twitter",
+      "twitterUrl": "Twitter URL",
+      "whatsapp": "WhatsApp",
+      "whatsappNumber": "WhatsApp number",
+      "errors": {
+        "saveFailed": "Failed to save settings. Check console for details."
+      }
     }
   }
 }

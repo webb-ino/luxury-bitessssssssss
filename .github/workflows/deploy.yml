@@ -3,19 +3,44 @@ name: Deploy
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 jobs:
   deploy-frontend:
+    name: Deploy Frontend to GitHub Pages
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm ci
-      - run: npm run build
-      - run: npx tsc --noEmit
-      - run: npm run lint
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run TypeScript check
+        run: npx tsc --noEmit
+
+      - name: Run ESLint
+        run: npm run lint
+
+      - name: Build Next.js
+        run: npm run build
+
+      # Get the base path from NEXT_PUBLIC_BASE_PATH env var or default
+      - name: Set base path
+        id: basepath
+        run: |
+          echo "BASE_PATH=${NEXT_PUBLIC_BASE_PATH:-''}" >> $GITHUB_OUTPUT
 
       # Deploy frontend to GitHub Pages
       - name: Deploy to GitHub Pages
@@ -26,21 +51,43 @@ jobs:
           keep_files: false
           user_name: github-actions[bot]
           user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          # Only publish if base path changed or initial deploy
+          # base_path defaults to '' if not set
 
   deploy-functions:
+    name: Deploy Cloud Functions
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm ci
-      - run: npx tsc --noEmit
+          cache: 'npm'
 
-      # Deploy Cloud Functions
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build functions
+        run: npm run build --prefix functions
+
       - name: Deploy Functions
         uses: firebase/github-actions-deploy@latest
         with:
-          projectId: demo-luxury-bites
+          projectId: ${{ secrets.NEXT_PUBLIC_FIREBASE_PROJECT_ID || 'demo-luxury-bites' }}
           region: asia-south1
           token: ${{ secrets.FIREBASE_TOKEN }}
+
+      # Export environment variables for frontend
+      - name: Export NEXT_PUBLIC vars
+        run: |
+          echo "NEXT_PUBLIC_BASE_PATH=${{ steps.basepath.outputs.BASE_PATH }}" >> $GITHUB_ENV
+          echo "NEXT_PUBLIC_FIREBASE_PROJECT_ID=${{ secrets.NEXT_PUBLIC_FIREBASE_PROJECT_ID || 'demo-luxury-bites' }}" >> $GITHUB_ENV
+          echo "NEXT_PUBLIC_BASE_URL=https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name || '' }}/" >> $GITHUB_ENV

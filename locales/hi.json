@@ -68,7 +68,10 @@
   "common": {
     "language": "भाषा",
     "english": "English",
-    "hindi": "हिन्दी"
+    "hindi": "हिन्दी",
+    "inactive": "निष्क्रिय",
+    "yes": "हाँ",
+    "no": "नहीं"
   },
   "admin": {
     "login": {
@@ -119,7 +122,201 @@
       "confirm": "पुष्टि करें",
       "yes": "हाँ",
       "no": "नहीं",
-      "close": "बंद करें"
+      "close": "बंद करें",
+      "loadMore": "और लोड करें",
+      "saving": "सेव हो रहा है…",
+      "notFound": "नहीं मिला।",
+      "viewAll": "सभी देखें",
+      "actions": "कार्रवाई",
+      "view": "देखें",
+      "backToAdmin": "← एडमिन डैशबोर्ड पर वापस जाएँ"
+    },
+    "customers": {
+      "table": {
+        "name": "नाम",
+        "phone": "फ़ोन",
+        "email": "ईमेल",
+        "orders": "ऑर्डर",
+        "totalSpent": "कुल खर्च",
+        "lastOrder": "अंतिम ऑर्डर"
+      }
+    },
+    "enquiries": {
+      "table": {
+        "name": "नाम",
+        "email": "ईमेल",
+        "phone": "फ़ोन",
+        "subject": "विषय",
+        "status": "स्थिति",
+        "date": "तारीख"
+      }
+    },
+    "help": {
+      "contact": "वेब्बिनो से संपर्क करें",
+      "developer": "वेबसाइट डेवलपर",
+      "credit": "डैशबोर्ड वेब्बिनो द्वारा बनाया और प्रबंधित",
+      "support": "सहायता: webbino0408@gmail.com | +91 9406422417",
+      "emailUs": "हमें ईमेल करें",
+      "emailBody": "एडमिन टीम को संदेश भेजें:",
+      "emailSubject": "विषय: लक्ज़री बाइट्स एडमिन के बारे में पूछताछ",
+      "sendEmail": "ईमेल भेजें",
+      "callUs": "हमें कॉल करें",
+      "callButton": "कॉल +91 9406422417",
+      "whatsapp": "व्हाट्सएप",
+      "waButton": "व्हाट्सएप +91 9406422417",
+      "waMessage": "नमस्ते, मुझे एडमिन पैनल के बारे में एक प्रश्न है।",
+      "waNote": "WhatsApp संदेश (कोई API एकीकरण नहीं - wa.me खोलता है)"
+    },
+    "orders": {
+      "backToOrders": "ऑर्डर पर वापस जाएँ",
+      "filters": {
+        "status": "स्थिति",
+        "allStatuses": "सभी स्थितियाँ",
+        "search": "खोजें",
+        "searchPlaceholder": "ऑर्डर नंबर, ग्राहक नाम, फ़ोन..."
+      },
+      "status": {
+        "pending": "लंबित",
+        "confirmed": "पुष्टि हुआ",
+        "preparing": "तैयारी में",
+        "ready": "तैयार",
+        "completed": "पूरा हुआ",
+        "cancelled": "रद्द"
+      },
+      "fulfilment": {
+        "pickup": "पिकअप",
+        "delivery": "डिलीवरी"
+      },
+      "table": {
+        "order": "ऑर्डर",
+        "customer": "ग्राहक",
+        "items": "आइटम",
+        "fulfilment": "पूर्ति",
+        "total": "कुल",
+        "status": "स्थिति",
+        "date": "तारीख"
+      },
+      "detail": {
+        "customer": "ग्राहक",
+        "name": "नाम",
+        "phone": "फ़ोन",
+        "email": "ईमेल",
+        "whatsappConsent": "WhatsApp सहमति",
+        "fulfilment": "पूर्ति",
+        "type": "प्रकार",
+        "address": "पता",
+        "timeSlot": "समय स्लॉट",
+        "notes": "नोट्स",
+        "items": "आइटम",
+        "subtotal": "उप-योग",
+        "deliveryFee": "डिलीवरी शुल्क",
+        "total": "कुल",
+        "updateStatus": "स्थिति अपडेट करें",
+        "saveStatus": "स्थिति सेव करें"
+      },
+      "errors": {
+        "updateFailed": "ऑर्डर अपडेट करने में विफल। विवरण के लिए कंसोल जाँचें।"
+      },
+      "whatsapp": {
+        "title": "WhatsApp अपडेट",
+        "sendButton": "WhatsApp पर भेजें",
+        "copyButton": "संदेश कॉपी करें",
+        "copied": "कॉपी किया गया!",
+        "sentBadge": "WhatsApp भेजा गया",
+        "sentAt": "अंतिम बार भेजा गया",
+        "noConsent": "ग्राहक ने WhatsApp संदेशों के लिए सहमति नहीं दी।"
+      }
+    },
+    "overview": {
+      "revenueToday": "आज का राजस्व",
+      "ordersToday": "आज के ऑर्डर",
+      "pendingOrders": "लंबित ऑर्डर",
+      "totalProducts": "कुल उत्पाद",
+      "recentOrders": "हाल के ऑर्डर"
+    },
+    "products": {
+      "newProduct": "नया उत्पाद",
+      "editProduct": "उत्पाद संपादित करें",
+      "deleteTitle": "उत्पाद हटाएँ",
+      "deleteConfirm": "क्या आप निश्चित हैं?",
+      "deleteWarning": "यह कार्रवाई पूर्ववत नहीं की जा सकती।",
+      "errors": {
+        "saveFailed": "उत्पाद सेव करने में विफल। विवरण के लिए कंसोल जाँचें।",
+        "deleteFailed": "उत्पाद हटाने में विफल। विवरण के लिए कंसोल जाँचें।"
+      },
+      "form": {
+        "name": "नाम (अंग्रेज़ी)",
+        "nameHi": "नाम (हिन्दी)",
+        "description": "विवरण (अंग्रेज़ी)",
+        "descriptionHi": "विवरण (हिन्दी)",
+        "price": "कीमत (₹)",
+        "stock": "स्टॉक",
+        "categories": "श्रेणियाँ",
+        "featured": "चुनिंदा",
+        "visible": "दिखाई दे",
+        "slug": "स्लग",
+        "image": "छवि URL"
+      },
+      "table": {
+        "product": "उत्पाद",
+        "categories": "श्रेणियाँ",
+        "price": "कीमत",
+        "stock": "स्टॉक",
+        "featured": "चुनिंदा",
+        "visible": "दिखाई दे"
+      }
+    },
+    "reports": {
+      "weekly": "साप्ताहिक रिपोर्ट",
+      "weeklyDateRange": "तारीख सीमा",
+      "weeklyRevenue": "राजस्व",
+      "weeklyOrders": "ऑर्डर",
+      "weeklyAvgOrder": "औसत ऑर्डर मूल्य",
+      "weeklyNewCustomers": "नए ग्राहक",
+      "weeklyReturningCustomers": "वापसी करने वाले ग्राहक",
+      "monthly": "मासिक रिपोर्ट",
+      "monthlyMonth": "महीना",
+      "monthlyRevenue": "राजस्व",
+      "monthlyOrders": "ऑर्डर",
+      "monthlyAvgOrder": "औसत ऑर्डर मूल्य",
+      "monthlyTopProduct": "शीर्ष उत्पाद",
+      "monthlyNewCustomers": "नए ग्राहक",
+      "monthlyReturningCustomers": "वापसी करने वाले ग्राहक"
+    },
+    "revenue": {
+      "dailyRevenue": "दैनिक राजस्व",
+      "dailyOrders": "दैनिक ऑर्डर",
+      "totalRevenue": "कुल राजस्व",
+      "totalOrders": "कुल ऑर्डर",
+      "avgOrder": "औसत ऑर्डर मूल्य"
+    },
+    "settings": {
+      "basic": "बुनियादी सेटिंग्स",
+      "restaurantName": "दुकान का नाम",
+      "phoneFormat": "फ़ोन प्रारूप",
+      "currency": "मुद्रा",
+      "currencySymbol": "मुद्रा प्रतीक",
+      "taxRate": "कर दर (%)",
+      "deliveryFee": "डिलीवरी शुल्क",
+      "businessHours": "व्यावसायिक घंटे",
+      "fulfillmentType": "पूर्ति प्रकार",
+      "fulfillment": {
+        "pickup": "केवल पिकअप",
+        "delivery": "केवल डिलीवरी",
+        "both": "दोनों"
+      },
+      "socialMedia": "सोशल मीडिया",
+      "instagram": "इंस्टाग्राम",
+      "instagramUrl": "इंस्टाग्राम URL",
+      "facebook": "फेसबुक",
+      "facebookUrl": "फेसबुक URL",
+      "twitter": "ट्विटर",
+      "twitterUrl": "ट्विटर URL",
+      "whatsapp": "व्हाट्सएप",
+      "whatsappNumber": "व्हाट्सएप नंबर",
+      "errors": {
+        "saveFailed": "सेटिंग्स सेव करने में विफल। विवरण के लिए कंसोल जाँचें।"
+      }
     }
   }
 }
